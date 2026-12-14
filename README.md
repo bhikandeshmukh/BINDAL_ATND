@@ -1,20 +1,20 @@
-<div align="center">
+<p align="center"><img src="assets/header.svg" width="100%" alt="Bindal Attendance Tracker — Employee attendance management with geofenced check-in/out, leave and night-duty handling, monthly reports and a companion Android app." /></p>
 
-# 📋 Bindal Attendance Tracker
+<div align="center">
 
 **Employee attendance management with geofenced check-in/out, leave and night-duty handling, monthly reports and a companion Android app.**
 
 <br/>
 
-<img src="https://img.shields.io/badge/Next.js-1e293b?style=for-the-badge&logo=nextdotjs&logoColor=38bdf8" alt="Next.js" />
-<img src="https://img.shields.io/badge/TypeScript-1e293b?style=for-the-badge&logo=typescript&logoColor=38bdf8" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Firebase-1e293b?style=for-the-badge&logo=firebase&logoColor=38bdf8" alt="Firebase" />
-<img src="https://img.shields.io/badge/Android-1e293b?style=for-the-badge&logo=android&logoColor=38bdf8" alt="Android" />
-<img src="https://img.shields.io/badge/License-MIT-1e293b?style=for-the-badge&logoColor=22c55e" alt="MIT" />
+<img src="https://img.shields.io/badge/Next.js-ea580c?style=for-the-badge&logo=nextdotjs&logoColor=fff7ed" alt="Next.js" />
+<img src="https://img.shields.io/badge/TypeScript-ea580c?style=for-the-badge&logo=typescript&logoColor=fff7ed" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Firebase-ea580c?style=for-the-badge&logo=firebase&logoColor=fff7ed" alt="Firebase" />
+<img src="https://img.shields.io/badge/Android-ea580c?style=for-the-badge&logo=android&logoColor=fff7ed" alt="Android" />
+<img src="https://img.shields.io/badge/License-MIT-ea580c?style=for-the-badge&logoColor=fff7ed" alt="MIT" />
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## ✨ Features
 
@@ -31,6 +31,8 @@
 
 ---
 
+<img src="assets/divider.svg" width="100%" alt="" />
+
 ## 🚀 Quick start
 
 ```bash
@@ -43,28 +45,20 @@ See `SETUP_GUIDE.md` for full Firebase setup.
 
 ---
 
+<img src="assets/divider.svg" width="100%" alt="" />
+
 ## 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,firebase,kotlin&theme=dark" alt="Stack" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,firebase,kotlin&theme=light" alt="Stack" />
 </p>
 
 ---
 
+<img src="assets/divider.svg" width="100%" alt="" />
+
 ## 📄 License
 
 Released under the [MIT License](LICENSE).
----
 
-<div align="center">
-
-<sub>Built by <b>Bhikan Deshmukh</b> — AI agents · e-commerce automation · dashboards · apps</sub>
-
-<br/><br/>
-
-<a href="mailto:thebhikandeshmukh@gmail.com"><img src="https://img.shields.io/badge/Email-1e293b?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/bhikanbeshmukh/"><img src="https://img.shields.io/badge/LinkedIn-1e293b?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a>
-<a href="https://t.me/bhikan_deshmukh"><img src="https://img.shields.io/badge/Telegram-1e293b?style=for-the-badge&logo=telegram&logoColor=38bdf8" alt="Telegram" /></a>
-<a href="https://github.com/bhikandeshmukh"><img src="https://img.shields.io/badge/GitHub-1e293b?style=for-the-badge&logo=github&logoColor=38bdf8" alt="GitHub" /></a>
-
-</div>
+<p align="center"><img src="assets/footer.svg" width="100%" alt="" /></p>
